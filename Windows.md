@@ -14,7 +14,7 @@ To install Reaver on Windows please follow the steps as listed, one by one:
 * open command prompt as **Administrator** (press `Windows` -> type `cmd` -> right click -> `Run as Administrator`)
 * create a new environment for Reaver: `conda create -n reaver-env python=3.6`
 * activate the environment: `activate reaver-env`
-* install TensorFlow + CUDA toolkit: `conda install -c tensorflow-gpu`
+* install TensorFlow + CUDA toolkit: `conda install tensorflow-gpu`
 * install PySC2 from source: `pip install https://github.com/deepmind/pysc2/archive/master.zip`
 * install Reaver: `pip install reaver`
 
